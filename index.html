@@ -158,9 +158,8 @@ footer{padding-bottom:96px!important}
 /* Movimiento */
 .hero{position:relative;overflow:hidden}
 .hero .wrap{position:relative;z-index:1}
-.hero::before{content:"";position:absolute;left:max(1vw,calc(50% - 900px));top:50%;margin-top:calc(min(28vw,420px) * -.6);width:min(28vw,420px);aspect-ratio:251/300;background:#fff;opacity:.08;-webkit-mask:url(img/logo-vc.png) center/contain no-repeat;mask:url(img/logo-vc.png) center/contain no-repeat;animation:drift 20s ease-in-out infinite alternate;pointer-events:none}
-@keyframes drift{to{transform:translate(14px,-12px) rotate(-3deg)}}
-@media(max-width:1560px){.hero::before{display:none}}
+.hero::before{content:"";position:absolute;left:-10%;bottom:-30%;width:min(62vw,780px);aspect-ratio:251/300;background:#fff;opacity:.06;-webkit-mask:url(img/logo-vc.png) center/contain no-repeat;mask:url(img/logo-vc.png) center/contain no-repeat;animation:drift 20s ease-in-out infinite alternate;pointer-events:none}
+@keyframes drift{to{transform:translate(40px,-30px) rotate(-5deg)}}
 @keyframes up{from{opacity:0;transform:translateY(26px)}}
 @keyframes archin{from{opacity:0;transform:translateY(34px) scale(.95)}}
 .js .hero .wrap>div:first-child>*{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
