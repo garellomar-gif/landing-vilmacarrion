@@ -170,6 +170,8 @@ footer{padding-bottom:96px!important}
 .area li:hover{padding-left:6px}
 .ways .photo img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
 .ways .photo:hover img{transform:scale(1.04)}
+.ways .photo{transition:box-shadow .4s,transform .4s}
+.ways .photo:hover{transform:translateY(-5px);box-shadow:0 20px 44px rgba(31,48,62,.22)}
 .links a{background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;padding-bottom:2px;transition:background-size .3s,color .2s}
 .links a:hover{background-size:100% 1px}
 nav{transition:box-shadow .3s}
@@ -180,7 +182,7 @@ nav.scrolled{box-shadow:0 6px 22px rgba(20,35,48,.10)}
 .steps li:hover i{transform:translateX(4px)}
 .steps li:hover{background:light-dark(rgba(255,255,255,.82),rgba(255,255,255,.07));box-shadow:0 8px 22px rgba(31,48,62,.08);border-top-color:transparent}
 .steps li:hover + li{border-top-color:transparent}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.grid-ig img,.area,.area img,.area li,.ways .photo img,.steps i{transition:none}.hero::before,.float::after{animation:none}.area:hover{transform:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.grid-ig img,.area,.area img,.area li,.ways .photo img,.steps i{transition:none}.hero::before,.float::after{animation:none}.area:hover,.ways .photo:hover{transform:none}.ways .photo{transition:none}}
 </style>
 <script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("js")</script>
 </head>
