@@ -67,6 +67,7 @@ nav .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px)}
 .nav-web:hover{background:#3a5468}
 .nav-web svg{width:18px;height:18px}
 .hero{background:var(--slate);color:var(--slate-ink)}
+.hero.band{padding-block:clamp(36px,4.5vw,64px)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,5vw,72px);align-items:center}
 .hero h1{font-size:clamp(50px,7vw,88px)}
 .hero .role{font-size:clamp(20px,2.1vw,23px);margin:22px 0 0;max-width:30em;color:color-mix(in srgb,var(--slate-ink) 86%,transparent)}
@@ -77,7 +78,7 @@ nav .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px)}
 .chips a:focus-visible{outline:2px solid var(--slate-ink);outline-offset:2px}
 .actions{display:flex;flex-wrap:wrap;gap:12px}
 .hero .ghost{color:var(--slate-ink)}
-.arch{position:relative;aspect-ratio:4/5;border-radius:999px 999px 24px 24px;overflow:hidden;border:10px solid color-mix(in srgb,var(--slate-ink) 16%,transparent)}
+.arch{position:relative;width:100%;max-width:min(400px,52vh);justify-self:center;aspect-ratio:4/5;border-radius:999px 999px 24px 24px;overflow:hidden;border:10px solid color-mix(in srgb,var(--slate-ink) 16%,transparent)}
 .arch img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
 .arch .tag{position:absolute;left:16px;bottom:16px;background:var(--bg);color:var(--ink);border-radius:14px;padding:10px 14px;font-size:15px;line-height:1.35}
 .tag b{font-family:"Cormorant Garamond",serif;font-size:22px;font-style:italic;display:block}
@@ -158,8 +159,9 @@ footer{padding-bottom:96px!important}
 /* Movimiento */
 .hero{position:relative;overflow:hidden}
 .hero .wrap{position:relative;z-index:1}
-.hero::before{content:"";position:absolute;left:-10%;bottom:-30%;width:min(62vw,780px);aspect-ratio:251/300;background:#fff;opacity:.06;-webkit-mask:url(img/logo-vc.png) center/contain no-repeat;mask:url(img/logo-vc.png) center/contain no-repeat;animation:drift 20s ease-in-out infinite alternate;pointer-events:none}
-@keyframes drift{to{transform:translate(40px,-30px) rotate(-5deg)}}
+.hero::before{content:"";position:absolute;left:max(2vw,calc(50% - 860px));top:50%;margin-top:calc(min(24vw,300px) * -.6);width:min(24vw,300px);aspect-ratio:251/300;background:#fff;opacity:.08;-webkit-mask:url(img/logo-vc.png) center/contain no-repeat;mask:url(img/logo-vc.png) center/contain no-repeat;animation:drift 20s ease-in-out infinite alternate;pointer-events:none}
+@keyframes drift{to{transform:translate(14px,-12px) rotate(-3deg)}}
+@media(max-width:1560px){.hero::before{display:none}}
 @keyframes up{from{opacity:0;transform:translateY(26px)}}
 @keyframes archin{from{opacity:0;transform:translateY(34px) scale(.95)}}
 .js .hero .wrap>div:first-child>*{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
