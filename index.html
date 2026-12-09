@@ -129,7 +129,9 @@ details[open] summary::after{content:"–"}
 details p{margin-top:10px;color:var(--soft)}
 .card{background:var(--slate);color:var(--slate-ink);border-radius:22px;padding:clamp(28px,4vw,44px);display:flex;flex-direction:column;gap:18px}
 .card h2{font-size:clamp(34px,4vw,46px)}
-.card dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px;font-size:17px}
+.card dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:18px;font-size:17px;flex:1;align-content:center}
+.card dt,.card dd{padding:11px 0;border-bottom:1px solid color-mix(in srgb,var(--slate-ink) 20%,transparent)}
+.card dl>:nth-last-child(-n+2){border-bottom:0}
 .card dt{color:color-mix(in srgb,var(--slate-ink) 70%,transparent)}
 .card dd{margin:0}
 .card .btn{align-self:flex-start}
