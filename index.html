@@ -66,7 +66,10 @@ nav .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px)}
 .hero h1{font-size:clamp(50px,7vw,88px)}
 .hero .role{font-size:clamp(19px,2vw,22px);margin:22px 0 0;max-width:30em;color:color-mix(in srgb,var(--slate-ink) 86%,transparent)}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 34px;padding:0;list-style:none}
-.chips li{border:1px solid color-mix(in srgb,var(--slate-ink) 45%,transparent);border-radius:999px;padding:5px 14px;font-size:15px}
+.chips li{border:1px solid color-mix(in srgb,var(--slate-ink) 45%,transparent);border-radius:999px;font-size:15px}
+.chips a{display:block;padding:5px 14px;border-radius:999px;text-decoration:none;color:inherit;transition:background .15s}
+.chips a:hover{background:color-mix(in srgb,var(--slate-ink) 16%,transparent)}
+.chips a:focus-visible{outline:2px solid var(--slate-ink);outline-offset:2px}
 .actions{display:flex;flex-wrap:wrap;gap:12px}
 .hero .ghost{color:var(--slate-ink)}
 .arch{position:relative;aspect-ratio:4/5;border-radius:999px 999px 24px 24px;overflow:hidden;border:10px solid color-mix(in srgb,var(--slate-ink) 16%,transparent)}
@@ -76,7 +79,8 @@ nav .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px)}
 .lead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 64px;align-items:end;margin-bottom:44px}
 .lead p{color:var(--soft)}
 .areas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
-.area{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);background:var(--mist);border-radius:22px;overflow:hidden}
+.area{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);background:var(--mist);border-radius:22px;overflow:hidden;scroll-margin-top:96px;transition:box-shadow .4s}
+.area:target{box-shadow:0 0 0 3px light-dark(#46637a,#9fb7ca),0 18px 44px rgba(31,48,62,.32)}
 .area img{width:100%;height:100%;object-fit:cover;min-height:100%}
 .area div{padding:28px}
 .area ul{margin:16px 0 0;padding:0;list-style:none}
@@ -149,7 +153,7 @@ footer{padding-bottom:96px!important}
     <div>
       <h1>Dra. Vilma<br><em>Carrión</em></h1>
       <p class="role">Odontóloga UBA. Odontología integral, ortodoncia y armonización orofacial en Quilmes Centro.</p>
-      <ul class="chips"><li>Niños y adultos</li><li>Ortodoncia</li><li>Toxina botulínica</li><li>Labios</li><li>Full face</li></ul>
+      <ul class="chips"><li><a href="#odontologia">Niños y adultos</a></li><li><a href="#odontologia">Ortodoncia</a></li><li><a href="#armonizacion">Toxina botulínica</a></li><li><a href="#armonizacion">Labios</a></li><li><a href="#armonizacion">Full face</a></li></ul>
       <div class="actions">
         <a class="btn wa" href="https://wa.me/541150113526?text=Hola%20Dra.%20Vilma%2C%20quiero%20hacer%20una%20consulta%20sobre%20" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Pedir turno por WhatsApp</a>
         <a class="btn web" href="https://www.consultoriosalberdiquilmes.com/?utm_source=landing&amp;utm_medium=enlace_pagina" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Turnos web</a>
@@ -169,7 +173,7 @@ footer{padding-bottom:96px!important}
       <p>Desde la limpieza de todos los años hasta un tratamiento de ortodoncia o un retoque de labios. Cada tratamiento empieza con una evaluación y un plan pensado para vos.</p>
     </div>
     <div class="areas">
-      <article class="area">
+      <article class="area" id="odontologia">
         <img src="img/modelo.jpg" alt="La doctora con un modelo de dientes en el consultorio" loading="lazy">
         <div>
           <h3>Odontología</h3>
@@ -181,7 +185,7 @@ footer{padding-bottom:96px!important}
           </ul>
         </div>
       </article>
-      <article class="area">
+      <article class="area" id="armonizacion">
         <img src="img/estetica.jpg" alt="La doctora con una jeringa de tratamiento estético" loading="lazy">
         <div>
           <h3>Armonización orofacial</h3>
