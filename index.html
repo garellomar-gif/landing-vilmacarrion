@@ -190,6 +190,11 @@ nav.scrolled{box-shadow:0 6px 22px rgba(20,35,48,.10)}
 .steps li:hover i{transform:translateX(4px)}
 .steps li:hover{background:light-dark(rgba(255,255,255,.82),rgba(255,255,255,.07));box-shadow:0 8px 22px rgba(31,48,62,.08);border-top-color:transparent}
 .steps li:hover + li{border-top-color:transparent}
+.steps li.live{background:light-dark(rgba(255,255,255,.82),rgba(255,255,255,.07));box-shadow:0 8px 22px rgba(31,48,62,.08);border-top-color:transparent}
+.steps li.live + li{border-top-color:transparent}
+.steps li.live i{transform:translateX(4px)}
+.area.live{transform:translateY(-5px);box-shadow:0 20px 44px rgba(31,48,62,.18)}
+.area.live img{transform:scale(1.05)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.grid-ig img,.area,.area img,.area li,.ways .photo img,.steps i{transition:none}.hero::before,.float::after{animation:none}.area:hover,.ways .photo:hover{transform:none}.ways .photo{transition:none}}
 </style>
 <script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("js")</script>
@@ -332,6 +337,11 @@ nav.scrolled{box-shadow:0 6px 22px rgba(20,35,48,.10)}
   const onScroll = () => { nav.classList.toggle("scrolled", scrollY > 8); totop.classList.toggle("show", scrollY > 500); };
   addEventListener("scroll", onScroll, { passive: true });
   onScroll();
+  const touch = matchMedia("(hover: none), (pointer: coarse)").matches;
+  if (touch && "IntersectionObserver" in window) {
+    const live = new IntersectionObserver(entries => entries.forEach(e => e.target.classList.toggle("live", e.isIntersecting)), { rootMargin: "-45% 0px -45% 0px" });
+    document.querySelectorAll(".steps li, .area").forEach(el => live.observe(el));
+  }
   if (root.classList.contains("js")) {
     const groups = [".lead > *", ".areas > .area", ".ways .photo", "#como-trabajo h2", ".steps li", ".quote", ".ig-head > *", ".grid-ig a", "#consultas h2", "#consultas details", ".card"];
     const items = [];
