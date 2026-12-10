@@ -90,7 +90,7 @@ nav .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px)}
 .lead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 64px;align-items:end;margin-bottom:44px}
 .lead p{color:var(--soft)}
 .areas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
-.area{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--mist);border-radius:22px;overflow:hidden;scroll-margin-top:96px;transition:box-shadow .4s}
+.area{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);background:var(--mist);border-radius:22px;overflow:hidden;scroll-margin-top:96px;transition:box-shadow .4s}
 .area:target{box-shadow:0 0 0 3px light-dark(#46637a,#9fb7ca),0 18px 44px rgba(31,48,62,.32)}
 .area img{width:100%;height:100%;object-fit:cover;min-height:100%}
 .area div{padding:28px}
@@ -178,14 +178,14 @@ footer{padding-bottom:96px!important}
 .area{transition:box-shadow .4s,transform .4s}
 .area{position:relative}
 .area::after{content:"";position:absolute;z-index:1;width:40px;aspect-ratio:251/300;background:#fff;opacity:.92;-webkit-mask:url(img/logo-vc.png) center/contain no-repeat;mask:url(img/logo-vc.png) center/contain no-repeat;pointer-events:none;filter:drop-shadow(0 1px 2px rgba(0,0,0,.25))}
-#odontologia::after{top:24px;left:calc(50% - 64px)}
-#armonizacion::after{bottom:28px;left:calc(25% - 20px)}
+#odontologia::after{top:24px;left:calc(55.55% - 64px)}
+#armonizacion::after{bottom:28px;left:calc(27.77% - 20px)}
 @media(max-width:520px){#odontologia::after{top:22px;left:auto;right:22px}#armonizacion::after{bottom:auto;top:250px;left:calc(50% - 20px)}}
 .area:hover{transform:translateY(-5px);box-shadow:0 20px 44px rgba(31,48,62,.18)}
 .area img{transition:transform .9s cubic-bezier(.2,.7,.2,1)}
-@media(min-width:521px){#odontologia img{object-position:70% 50%}}
+@media(min-width:521px){#odontologia img{object-position:62% 50%}}
 @media(max-width:1200px){.areas{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:1200px) and (min-width:521px){.area img{height:0;min-height:100%}}
+@media(max-width:1200px) and (min-width:521px){.area img{height:0;min-height:100%}#odontologia img{object-position:62% 22%}#armonizacion img{object-position:50% 18%}}
 @media(max-width:520px){.area img{height:330px!important}#odontologia img{object-position:50% 4%}#armonizacion img{object-position:50% 25%}}
 .area:hover img{transform:scale(1.05)}
 .area li{transition:padding-left .25s}
