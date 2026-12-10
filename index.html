@@ -176,6 +176,11 @@ footer{padding-bottom:96px!important}
 .js .rv{opacity:0;transform:translateY(30px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
 .js .rv.in{opacity:1;transform:none}
 .area{transition:box-shadow .4s,transform .4s}
+.area{position:relative}
+.area::after{content:"";position:absolute;z-index:1;width:40px;aspect-ratio:251/300;background:#fff;opacity:.92;-webkit-mask:url(img/logo-vc.png) center/contain no-repeat;mask:url(img/logo-vc.png) center/contain no-repeat;pointer-events:none;filter:drop-shadow(0 1px 2px rgba(0,0,0,.25))}
+#odontologia::after{top:24px;left:calc(44.444% - 64px)}
+#armonizacion::after{bottom:28px;left:calc(22.222% - 20px)}
+@media(max-width:520px){#odontologia::after{top:22px;left:auto;right:22px}#armonizacion::after{bottom:auto;top:250px;left:calc(50% - 20px)}}
 .area:hover{transform:translateY(-5px);box-shadow:0 20px 44px rgba(31,48,62,.18)}
 .area img{transition:transform .9s cubic-bezier(.2,.7,.2,1)}
 @media(min-width:521px){#odontologia img{object-position:12% 50%}}
@@ -244,7 +249,7 @@ nav.scrolled{box-shadow:0 6px 22px rgba(20,35,48,.10)}
     </div>
     <div class="areas">
       <article class="area" id="odontologia">
-        <img src="img/modelo.jpg?v=2" alt="La doctora con un modelo de dientes en el consultorio" loading="lazy">
+        <img src="img/modelo.jpg?v=3" alt="La doctora con un modelo de dientes en el consultorio" loading="lazy">
         <div>
           <h3>Odontología</h3>
           <ul>
@@ -256,7 +261,7 @@ nav.scrolled{box-shadow:0 6px 22px rgba(20,35,48,.10)}
         </div>
       </article>
       <article class="area" id="armonizacion">
-        <img src="img/estetica.jpg?v=2" alt="La doctora con una jeringa de tratamiento estético" loading="lazy">
+        <img src="img/estetica.jpg?v=3" alt="La doctora con una jeringa de tratamiento estético" loading="lazy">
         <div>
           <h3>Armonización orofacial</h3>
           <ul>
