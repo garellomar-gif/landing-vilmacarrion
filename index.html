@@ -183,9 +183,6 @@ footer{padding-bottom:96px!important}
 @media(max-width:520px){#odontologia::after{top:22px;left:auto;right:22px}#armonizacion::after{bottom:auto;top:250px;left:calc(50% - 20px)}}
 .area:hover{transform:translateY(-5px);box-shadow:0 20px 44px rgba(31,48,62,.18)}
 .area img{transition:transform .9s cubic-bezier(.2,.7,.2,1)}
-@media(min-width:521px){#odontologia img{object-position:62% 50%}}
-@media(max-width:1200px){.areas{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:1200px) and (min-width:521px){.area img{height:0;min-height:100%}#odontologia img{object-position:62% 22%}#armonizacion img{object-position:50% 18%}}
 @media(max-width:520px){.area img{height:330px!important}#odontologia img{object-position:50% 4%}#armonizacion img{object-position:50% 25%}}
 .area:hover img{transform:scale(1.05)}
 .area li{transition:padding-left .25s}
@@ -210,6 +207,17 @@ nav.scrolled{box-shadow:0 6px 22px rgba(20,35,48,.10)}
 .area.live{transform:translateY(-5px);box-shadow:0 20px 44px rgba(31,48,62,.18)}
 .area.live img{transform:scale(1.05)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.grid-ig img,.area,.area img,.area li,.ways .photo img,.steps i{transition:none}.hero::before,.float::after{animation:none}.area:hover,.ways .photo:hover{transform:none}.ways .photo{transition:none}}
+/* Computadora y tablet: foto arriba, texto abajo (en celular queda como estaba) */
+@media(min-width:521px){
+.area{display:flex;flex-direction:column}
+.area img{height:auto;min-height:0;aspect-ratio:10/7}
+#odontologia img{object-position:62% 30%}
+#armonizacion img{object-position:50% 22%}
+#odontologia::after,#armonizacion::after{top:22px;right:22px;left:auto;bottom:auto}
+.area div{padding:28px 32px 20px}
+}
+@media(min-width:700px){.areas{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:521px) and (max-width:699px){.area img{aspect-ratio:16/10}}
 </style>
 <script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("js")</script>
 </head>
